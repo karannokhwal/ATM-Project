@@ -1,0 +1,111 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="atm.css">
+    </head>
+    <body>
+        <div class="" style="text-align: center; background:linear-gradient(to right, rgb(165, 79, 79),rgb(166, 166, 243),pink);  height:600px; padding: 50px;">
+            
+        <div id="input" class="input" style=" border: 1px solid black;width: 400px; margin: 50px auto 0  ; padding: 30px; background-color: white;box-shadow: 20px 51px 30px rgba(96, 114, 89, 0.3); ">
+        <H1 style="color: blueviolet;">WELLCOM TO SBI ATM</H1>
+        <p>plese enter your pin</p>
+
+            <input id="pin" style="width: 260px; padding: 20px;" type="password" placeholder="enter the 4 diget pin">
+            <br>
+            <br>
+            <button onclick="login()" class="btn" style="margin-top: 20px; width: 100px; padding: 10px; color: #000; box-shadow: 10px 13px 10px rgb(250, 225, 225); border-radius: 10px; border: none; box-shadow: 1px 4px 10px black;">login</button>
+            <p id="msg"></p>
+        </div>
+         <div class="second" id="manu" style="display: none; border:1px solid black; width: 400px; padding: 30px; margin-top:10px ; margin: auto; background-color: white; border-radius: 20px;">
+            <button onclick="back()" style="width: 50px; border-radius: 10px; background-color: rgb(128, 164, 240); border: none; box-shadow: 1px 2px 30px rgb(54, 173, 209) ; float: left; " type="button">back</button>
+            <h1 style="font-size: 15px;">SBI ATM MANU</h1>
+            
+            
+            <hr style="color: #000;">
+            <p id="show" style="border:1px dotted black;">karan</p>
+            <br>
+            <input id="dps" type="text" placeholder="enter amount">
+
+            <br>
+            <br>
+            <br>
+            <br>
+
+            <button onclick="balance()" style="width: 20pc; padding: 10px; background-color: rgb(223, 176, 48); font-size: 20px;   border: none; margin-bottom: 10px;">CHAKE-BALANCE</button>
+             
+            <button onclick="diposit()" style="width: 20pc; padding: 10px; background-color: rgb(155, 167, 140); font-size: 20px;   border: none; margin-bottom: 10px;">DIPOSIT</button>
+
+
+            <button onclick="withrol()" style="width: 20pc; padding: 10px; background-color: rgb(151, 96, 147); font-size: 20px;   border: none; margin-bottom: 10px;">WITHROL</button>
+
+
+
+            <button onclick="mini()" style="width: 20pc; padding: 10px; background-color: greenyellow; font-size: 20px;   border: none; margin-bottom: 10px;">MINI STSTMENT</button>
+
+
+            <button onclick="pinchange()" style="width: 20pc; padding: 10px; background-color: rgb(63, 87, 100); font-size: 20px;   border: none; margin-bottom: 10px;">PIN CHANG</button>
+            
+            <button style="width: 20pc; padding: 10px; background-color: rgb(63, 87, 100); font-size: 20px;   border: none; margin-bottom: 10px;">EXIT</button>
+
+            
+            
+        </div>
+
+
+        <div id="pass" class="pass" style="width: 300px; display: block;; border: 1px solid rgb(226, 218, 218); margin: 10px auto; padding: 10px; text-align: center; border-radius: 20px; background-color: white; box-shadow: 2px 3px 5px black; display: none;">
+            <div class="btnm"  style="padding: 10px;">
+            <button onclick="back()" style="width: 50px; border-radius: 10px; background-color: rgb(128, 164, 240); border: none; box-shadow: 1px 2px 30px rgb(54, 173, 209) ; float: left; " type="button">back</button></div>
+
+            <p>change your password</p>
+    <div class="first">
+    <input id="one" type="password" placeholder="enter your old password">
+    </div>
+    <br>
+    <div class="tow">
+    <input id="two" type="password" placeholder="enter your new password">
+   </div>
+   <p id="pinmsg">loadind</p>
+    <br>
+    <button onclick="chagepass()">submit</button>
+</div>
+
+        </div>
+<div id="statmentbox" class="slip" style="display: none;">
+
+    <h2>🏦 NOKHWAL BANK</h2>
+    <p class="head">ATM MINI STATEMENT</p>
+
+    <hr>
+
+    <div class="info" >
+        <p>Date : <span id="date"></span></p>
+        <p>Time : <span id="time"></span></p>
+        <p>A/C : XXXX XXXX 4589</p>
+    </div>
+
+    <hr>
+
+    <p id="data">
+        No Transaction
+    </p>
+
+    <hr>
+
+    <h3 id="balance">Available Balance : ₹0</h3>
+
+    <p class="thank">
+        Thank You For Banking With Us
+    </p>
+
+</div>
+
+
+
+
+
+        <script src="ATM.js"></script>
+    </body>
+    </html>
